@@ -61,4 +61,23 @@ The dataset records a single relationship outcome and provides limited informati
 
 The predictive models also demonstrated limited discriminatory performance, with ROC-AUC remaining close to random classification. Findings should therefore be interpreted as exploratory associations within the available data rather than causal evidence of what determines relationship success.
 
+## Exploratory Data Analysis
+
+Exploratory analysis examined the distribution of dating-app outcomes and compared profile, usage and engagement characteristics between observations where a relationship formed and all other outcomes.
+
+Of the 50,000 observations:
+
+- **4,863** resulted in `Relationship Formed`
+- **45,137** resulted in other outcomes
+- Relationship formation represented **9.73%** of the dataset
+- The majority class represented **90.27%**
+
+The class imbalance was important for the modelling stage because a model predicting the majority outcome for every observation could achieve high overall accuracy while failing to identify relationship formation.
+
+### Dating-App Outcome Overview
+
+![Dating App Outcome Overview](images/outcome-overview.png)
+
+**Key finding:** Relationship formation represented a relatively small proportion of the available outcomes, so subsequent model evaluation prioritised minority-class performance rather than overall accuracy alone.
+
 Future analysis would benefit from longitudinal outcome data, richer interaction sequences, clearly defined observation and prediction windows, and validation using appropriately governed real-world data.

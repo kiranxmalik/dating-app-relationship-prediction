@@ -34,3 +34,23 @@ The dataset is synthetic, so findings from this project should not be interprete
 - SciPy
 - scikit-learn
 - GitHub
+  
+## Data Preparation
+
+The raw dataset was prepared in Power Query before exploratory and predictive analysis.
+
+Key preparation steps included:
+
+- Validating data types across the 19 source fields
+- Profiling the complete 50,000-record dataset for missing values and data quality
+- Trimming and cleaning categorical text fields
+- Validating duplicate records before analysis
+- Creating `RelationshipFormed` as the binary modelling target
+- Creating `RelationshipOutcome` for stakeholder-facing reporting
+- Engineering `InterestCount` from the original multi-value interest field
+
+### Data Quality Validation
+
+During preparation, an initial duplicate-removal transformation reduced the dataset from 50,000 to 6,573 records because duplicate detection had been applied across selected attributes rather than complete records.
+
+The transformation was investigated and removed, restoring all 50,000 valid observations before analysis. This demonstrated the importance of validating the effect of each transformation rather than assuming that standard cleaning operations improve data quality.

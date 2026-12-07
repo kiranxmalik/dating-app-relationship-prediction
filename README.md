@@ -2,19 +2,19 @@
 
 ## Data Science Project
 
-This project investigates whether profile, usage and engagement characteristics can meaningfully predict relationship formation within a synthetic online-dating dataset.
+This project investigates whether profile, usage and engagement characteristics can meaningfully predict relationship formation within an online-dating behaviour dataset.
 
 The analysis was completed as part of my Level 6 Data Scientist Apprenticeship and demonstrates an end-to-end data science workflow covering data preparation, exploratory data analysis, statistical testing, predictive modelling and data visualisation.
 
 ## Research Question
 
-**To what extent can profile and behavioural characteristics predict relationship formation within simulated online-dating data?**
+**To what extent can profile and behavioural characteristics predict relationship formation within online-dating behaviour data?**
 
 ## Dataset
 
 The project uses the publicly available **Dating App Behavior Dataset 2025** from Kaggle.
 
-- **50,000** synthetic observations
+- **50,000** observations
 - **19** original variables
 - Profile, demographic, usage and engagement characteristics
 - **10** original dating-app outcome categories
@@ -22,7 +22,7 @@ The project uses the publicly available **Dating App Behavior Dataset 2025** fro
 - Relationship formation rate: **9.73%**
 - Licence: **CC0 Public Domain**
 
-The dataset is synthetic, so findings from this project should not be interpreted as evidence about real dating-app users or real-world relationship success.
+The source dataset is described by its publisher as simulated data. Accordingly, this project focuses on demonstrating the analytical methodology and interpreting patterns within the available dataset rather than making causal claims about real-world relationship formation.
 
 ## Tools & Technologies
 
@@ -54,3 +54,11 @@ Key preparation steps included:
 During preparation, an initial duplicate-removal transformation reduced the dataset from 50,000 to 6,573 records because duplicate detection had been applied across selected attributes rather than complete records.
 
 The transformation was investigated and removed, restoring all 50,000 valid observations before analysis. This demonstrated the importance of validating the effect of each transformation rather than assuming that standard cleaning operations improve data quality.
+
+## Data & Model Limitations
+
+The dataset records a single relationship outcome and provides limited information on the sequence and timing of user interactions. This restricts analysis of how users progress through stages such as matching, conversation, dating and relationship formation.
+
+The predictive models also demonstrated limited discriminatory performance, with ROC-AUC remaining close to random classification. Findings should therefore be interpreted as exploratory associations within the available data rather than causal evidence of what determines relationship success.
+
+Future analysis would benefit from longitudinal outcome data, richer interaction sequences, clearly defined observation and prediction windows, and validation using appropriately governed real-world data.

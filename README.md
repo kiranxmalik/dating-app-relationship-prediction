@@ -143,3 +143,8 @@ Given that only 9.73% of observations represented relationship formation, a clas
 The available profile, usage and engagement characteristics did not provide sufficient discriminatory information to reliably predict relationship formation.
 
 The analysis demonstrates the importance of evaluating predictive models using appropriate metrics rather than relying on overall accuracy, particularly when the outcome classes are imbalanced.
+
+### Model Evaluation & Conclusion Dashboard
+
+![Model Evaluation and Conclusion](images/03-model-conclusion.png)
+

@@ -76,7 +76,7 @@ The class imbalance was important for the modelling stage because a model predic
 
 ### Dating-App Outcome Overview
 
-![Dating App Outcome Overview](images/outcome-overview.png)
+![Dating App Outcome Overview](images/outcome-overview.png.png)
 
 **Key finding:** Relationship formation represented a relatively small proportion of the available outcomes, so subsequent model evaluation prioritised minority-class performance rather than overall accuracy alone.
 

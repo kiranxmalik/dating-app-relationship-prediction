@@ -51,9 +51,24 @@ Key preparation steps included:
 
 ### Data Quality Validation
 
-During preparation, an initial duplicate-removal transformation reduced the dataset from 50,000 to 6,573 records because duplicate detection had been applied across selected attributes rather than complete records.
+### Power Query Transformation Evidence
 
-The transformation was investigated and removed, restoring all 50,000 valid observations before analysis. This demonstrated the importance of validating the effect of each transformation rather than assuming that standard cleaning operations improve data quality.
+Power Query was used to prepare and validate the dataset before analysis.
+
+The transformation workflow included:
+
+- Data-type validation and conversion
+- Trimming and cleaning categorical text fields
+- Creating the binary relationship-formation target
+- Creating a relationship-outcome category for reporting
+- Engineering an interest-count feature from the original interest tags
+- Reviewing column-quality indicators for missing values and errors
+
+The screenshot below demonstrates the Applied Steps, data profiling and feature-engineering workflow.
+
+![Power Query transformation steps](images/04-power-query-transformations.png)
+
+**Key learning:** Data preparation requires validating the impact of transformations to ensure that useful observations are not unintentionally removed or altered.
 
 ## Data & Model Limitations
 

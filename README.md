@@ -15,14 +15,19 @@ The analysis was completed as part of my Level 6 Data Scientist Apprenticeship a
 The project uses the publicly available **Dating App Behavior Dataset 2025** from Kaggle.
 
 - **50,000** observations
-- **19** original variables
+- **25** original variables
 - Profile, demographic, usage and engagement characteristics
 - **10** original dating-app outcome categories
 - **4,863** observations labelled `Relationship Formed`
 - Relationship formation rate: **9.73%**
 - Licence: **CC0 Public Domain**
 
-The source dataset is described by its publisher as simulated data. Accordingly, this project focuses on demonstrating the analytical methodology and interpreting patterns within the available dataset rather than making causal claims about real-world relationship formation.
+### Dataset Documentation
+
+A detailed data dictionary is available, documenting the 25 original variables, derived features and modelling target.
+
+[View the Data Dictionary](data-dictionary.md)
+
 
 ## Tools & Technologies
 

@@ -170,27 +170,26 @@ The analysis demonstrates the importance of evaluating predictive models using a
 
 ## Model Reproducibility & Validation
 
-An independently reconstructed Logistic Regression model was developed using Python and scikit-learn to validate the analytical conclusions.
+The original eight-feature class-weighted Logistic Regression model was independently reproduced using Python and scikit-learn.
 
-The validation model uses an 80/20 stratified train/test split, numerical standardisation, categorical encoding and balanced class weights.
+The model uses an 80/20 stratified train/test split, numerical standardisation, categorical encoding and balanced class weights.
 
 ### Reproduced Model Performance
 
-| Metric | Validation Result |
+| Metric | Reproduced Result |
 |--------|-------------------|
-| Precision | 9.52% |
-| Recall | 47.69% |
-| F1-score | 0.1587 |
-| ROC-AUC | 0.4884 |
-| PR-AUC | 0.0954 |
+| Precision | 9.992% |
+| Recall | 51.593% |
+| F1-score | 0.167417 |
+| ROC-AUC | 0.506570 |
+| PR-AUC | 0.101253 |
 
-The reproduced model showed similarly weak predictive discrimination to the original dashboard results. Differences in exact metrics reflect differences in modelling configuration, including feature selection and train/test settings.
+All five metrics reproduce the original model results reported in the Data Science Project.
 
 ### Reproducible Python Script
 
-[View Logistic Regression validation script](dating_app_logistic_regression.py)
+dating_app_logistic_regression.py
 
-The script contains the data preparation, model training and evaluation steps used for this independent validation.
+The script documents the original eight predictors, feature engineering, preprocessing, model training and evaluation.
 
-**Note:** This is a reconstructed validation model, not the original Copilot-assisted modelling code.
-
+The reproducibility check confirms that the reported model performance can be independently recreated using the source dataset and documented modelling configuration.

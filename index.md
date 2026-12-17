@@ -39,6 +39,24 @@ The available profile, usage and engagement characteristics did not provide suff
 
 ## Project Documentation
 
-- [Full Project README](README.md)
-- [Data Dictionary](data-dictionary.md)
-- [Reproducible Python Validation Script](dating_app_logistic_regression.py)
+Explore the supporting analysis and technical evidence:
+
+- 📘 [Full Project Documentation](README.md)
+- 📊 [Data Dictionary](data-dictionary.md)
+- 💻 [Reproducible Logistic Regression Script](dating_app_logistic_regression.py)
+
+## Power BI Dashboard Gallery
+
+The following dashboards communicate the exploratory findings, behavioural comparisons and predictive modelling results.
+
+### 1. Dating-App Outcome Overview
+
+![Dating App Outcome Overview](images/outcome-overview.png.png)
+
+### 2. Profile & Behaviour Analysis
+
+![Profile and Behaviour Analysis](images/02-profile-behaviour-eda.png)
+
+### 3. Model Evaluation & Conclusion
+
+![Model Evaluation and Conclusion](images/03-model-conclusion.png)

@@ -91,3 +91,20 @@ The analysis indicated limited separation between the two outcome groups, sugges
 ![Profile and Behaviour Analysis](images/02-profile-behaviour-eda.png)
 
 **Key finding:** The descriptive patterns did not provide strong evidence that the examined profile and behavioural characteristics could reliably distinguish relationship formation outcomes.
+
+## Statistical Analysis
+
+Statistical testing was conducted to investigate whether selected behavioural characteristics differed significantly between observations where a relationship formed and those where it did not.
+
+Welch's independent-samples t-tests were used to compare group means, while Cohen's d was calculated to assess the practical magnitude of observed differences.
+
+### Statistical Test Results
+
+| Variable | p-value | Cohen's d | Interpretation |
+|----------|---------|-----------|----------------|
+| App usage time | 0.444 | -0.012 | No statistically significant difference; negligible effect |
+| Likes received | 0.476 | 0.011 | No statistically significant difference; negligible effect |
+
+### Key Findings
+
+- Neither variable demonstrated a statistically significant difference between the two relationship outcome groups at the

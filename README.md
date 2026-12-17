@@ -94,6 +94,26 @@ The analysis indicated limited separation between the two outcome groups, sugges
 
 ## Statistical Analysis
 
+Statistical testing was conducted to investigate whether selected behavioural characteristics differed significantly between observations where a relationship formed and those where it did not.
+
+Welch's independent-samples t-tests were used to compare group means, while Cohen's d was calculated to assess the practical magnitude of observed differences.
+
+### Statistical Test Results
+
+| Variable | p-value | Cohen's d | Interpretation |
+|----------|---------|-----------|----------------|
+| App usage time | 0.444 | -0.012 | No statistically significant difference; negligible effect |
+| Likes received | 0.476 | 0.011 | No statistically significant difference; negligible effect |
+
+### Key Findings
+
+- Neither variable demonstrated a statistically significant difference between the two relationship outcome groups at the 5% significance level.
+- Cohen's d values were close to zero, indicating negligible practical differences.
+- The findings suggested that these individual behavioural measures offered limited discriminatory information for predicting relationship formation.
+
+These results informed the subsequent predictive modelling stage, where multiple characteristics were evaluated together rather than relying on individual variables.
+
+
 ## Predictive Modelling
 
 Logistic Regression was used to investigate whether profile, usage and engagement characteristics could collectively predict relationship formation.

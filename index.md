@@ -47,7 +47,7 @@ Explore the supporting analysis and technical evidence:
 
 ## Power BI Dashboard Gallery
 
-The following dashboards communicate the exploratory findings, behavioural comparisons and predictive modelling results.
+The following dashboards present the exploratory findings, behavioural comparisons and predictive modelling results.
 
 ### 1. Dating-App Outcome Overview
 

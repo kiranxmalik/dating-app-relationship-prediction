@@ -81,3 +81,13 @@ The class imbalance was important for the modelling stage because a model predic
 **Key finding:** Relationship formation represented a relatively small proportion of the available outcomes, so subsequent model evaluation prioritised minority-class performance rather than overall accuracy alone.
 
 Future analysis would benefit from longitudinal outcome data, richer interaction sequences, clearly defined observation and prediction windows, and validation using appropriately governed real-world data.
+
+### Profile & Behaviour Analysis
+
+Exploratory analysis examined whether profile characteristics, app usage and engagement measures differed between observations where a relationship formed and those where it did not.
+
+The analysis indicated limited separation between the two outcome groups, suggesting that the available characteristics had weak individual discriminatory value.
+
+![Profile and Behaviour Analysis](images/02-profile-behaviour-eda.png)
+
+**Key finding:** The descriptive patterns did not provide strong evidence that the examined profile and behavioural characteristics could reliably distinguish relationship formation outcomes.

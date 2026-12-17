@@ -94,17 +94,32 @@ The analysis indicated limited separation between the two outcome groups, sugges
 
 ## Statistical Analysis
 
-Statistical testing was conducted to investigate whether selected behavioural characteristics differed significantly between observations where a relationship formed and those where it did not.
+## Predictive Modelling
 
-Welch's independent-samples t-tests were used to compare group means, while Cohen's d was calculated to assess the practical magnitude of observed differences.
+Logistic Regression was used to investigate whether profile, usage and engagement characteristics could collectively predict relationship formation.
 
-### Statistical Test Results
+The dataset was divided into training and testing subsets, and model performance was assessed using precision, recall, F1-score and ROC-AUC.
 
-| Variable | p-value | Cohen's d | Interpretation |
-|----------|---------|-----------|----------------|
-| App usage time | 0.444 | -0.012 | No statistically significant difference; negligible effect |
-| Likes received | 0.476 | 0.011 | No statistically significant difference; negligible effect |
+Given that only 9.73% of observations represented relationship formation, a class-weighted Logistic Regression model was evaluated to address class imbalance.
+
+### Model Performance
+
+| Metric | Class-Weighted Logistic Regression |
+|--------|------------------------------------|
+| Precision | 10.0% |
+| Recall | 51.6% |
+| F1-score | 0.167 |
+| ROC-AUC | 0.507 |
 
 ### Key Findings
 
-- Neither variable demonstrated a statistically significant difference between the two relationship outcome groups at the
+- The model identified approximately 51.6% of relationship-formation outcomes.
+- Precision remained low at 10.0%, indicating that most positive predictions were incorrect.
+- ROC-AUC of 0.507 indicated discrimination only marginally above random classification.
+- Class weighting improved sensitivity to the minority outcome but did not establish reliable predictive performance.
+
+### Overall Conclusion
+
+The available profile, usage and engagement characteristics did not provide sufficient discriminatory information to reliably predict relationship formation.
+
+The analysis demonstrates the importance of evaluating predictive models using appropriate metrics rather than relying on overall accuracy, particularly when the outcome classes are imbalanced.

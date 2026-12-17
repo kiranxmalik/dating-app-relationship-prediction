@@ -41,9 +41,9 @@ The available profile, usage and engagement characteristics did not provide suff
 
 Explore the supporting analysis and technical evidence:
 
-- 📘 [Full Project Documentation](README.md)
-- 📊 [Data Dictionary](data-dictionary.md)
-- 💻 [Reproducible Logistic Regression Script](dating_app_logistic_regression.py)
+- [Full Project README](README.md)
+- [Data Dictionary](data-dictionary.md)
+- [Reproducible Python Validation Script](dating_app_logistic_regression.py)
 
 ## Power BI Dashboard Gallery
 

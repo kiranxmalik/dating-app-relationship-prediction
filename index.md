@@ -5,7 +5,7 @@ title: From Swipe to Relationship
 
 # From Swipe to Relationship
 
-### A Data Science Portfolio Project by Kiran Malik
+### Level 6 Data Scientist Apprenticeship | Data Science Project
 
 **Predicting relationship formation using profile, usage and engagement characteristics**
 
